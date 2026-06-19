@@ -2,18 +2,22 @@
 
 [ext_resource path="res://Scenes/Player.tscn" type="PackedScene" id=1]
 
-[sub_resource type="LineShape2D" id=1]
-normal = Vector2( 0, -10 )
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 563.5, 41 )
 
 [node name="root" type="Node2D"]
+__meta__ = {
+"_edit_horizontal_guides_": [ -117.0 ]
+}
 
 [node name="Player" parent="." instance=ExtResource( 1 )]
-position = Vector2( 508, 253 )
+position = Vector2( 511, 95 )
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
 position = Vector2( 508, 297 )
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2( 17.5, 31 )
 shape = SubResource( 1 )
 
 [node name="Camera2D" type="Camera2D" parent="."]
