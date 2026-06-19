@@ -1,0 +1,9 @@
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/Debug/Very Serious Game Jam Submission.csproj.AssemblyReference.cache
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/Debug/Very Serious Game Jam Submission.GeneratedMSBuildEditorConfig.editorconfig
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/Debug/Very Serious Game Jam Submission.AssemblyInfoInputs.cache
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/Debug/Very Serious Game Jam Submission.AssemblyInfo.cs
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/Debug/Very Serious Game Jam Submission.csproj.CoreCompileInputs.cache
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/bin/Debug/Very Serious Game Jam Submission.dll
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/bin/Debug/Very Serious Game Jam Submission.pdb
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/Debug/Very Serious Game Jam Submission.dll
+/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/Debug/Very Serious Game Jam Submission.pdb

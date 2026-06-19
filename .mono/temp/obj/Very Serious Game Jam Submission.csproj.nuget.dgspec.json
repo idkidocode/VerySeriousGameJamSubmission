@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/lucas/Documents/VerySeriousGameJamSubmission/Very Serious Game Jam Submission.csproj": {}
+  },
+  "projects": {
+    "/home/lucas/Documents/VerySeriousGameJamSubmission/Very Serious Game Jam Submission.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/lucas/Documents/VerySeriousGameJamSubmission/Very Serious Game Jam Submission.csproj",
+        "projectName": "Very Serious Game Jam Submission",
+        "projectPath": "/home/lucas/Documents/VerySeriousGameJamSubmission/Very Serious Game Jam Submission.csproj",
+        "packagesPath": "/home/lucas/.nuget/packages/",
+        "outputPath": "/home/lucas/Documents/VerySeriousGameJamSubmission/.mono/temp/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/lucas/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "targetAlias": "net472",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net472": {
+          "targetAlias": "net472",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.109/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
