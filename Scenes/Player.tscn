@@ -1,6 +1,7 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene load_steps=5 format=2]
 
 [ext_resource path="res://Scripts/player_movement.cs" type="Script" id=1]
+[ext_resource path="res://Scenes/Gun.tscn" type="PackedScene" id=2]
 
 [sub_resource type="QuadMesh" id=1]
 size = Vector2( 50, 50 )
@@ -14,10 +15,9 @@ script = ExtResource( 1 )
 [node name="MeshInstance2D" type="MeshInstance2D" parent="."]
 mesh = SubResource( 1 )
 
-[node name="MeshInstance2D2" type="MeshInstance2D" parent="."]
-position = Vector2( 0, 40 )
-scale = Vector2( 0.279999, 1 )
-mesh = SubResource( 1 )
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource( 2 )
+
+[node name="WeaponAnchor" type="Node2D" parent="."]
+
+[node name="Gun" parent="WeaponAnchor" instance=ExtResource( 2 )]

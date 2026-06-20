@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Scenes/Gun.cs" type="Script" id=1]
+
+[sub_resource type="QuadMesh" id=1]
+
+[node name="Gun" type="Node2D"]
+position = Vector2( 71, 0 )
+scale = Vector2( 0.880001, 0.6 )
+script = ExtResource( 1 )
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+scale = Vector2( 85.6841, 30.3735 )
+mesh = SubResource( 1 )
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="."]
+position = Vector2( -32.9545, 40 )
+scale = Vector2( 19.2639, 58.2751 )
+mesh = SubResource( 1 )
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+scale = Vector2( 1, 1.00719 )
+cast_to = Vector2( 1000, 0 )

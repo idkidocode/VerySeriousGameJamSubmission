@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Very Serious Game Jam Submission")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e021ef9ac8e940f3948d1805feb4cce6ebd15163")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+323c85bd91d3fb1d0b21eb2fdbe76d80a847198d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Very Serious Game Jam Submission")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Very Serious Game Jam Submission")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
