@@ -1,8 +1,6 @@
-[gd_scene load_steps=5 format=2]
+[gd_scene load_steps=4 format=2]
 
 [ext_resource path="res://Scripts/player_movement.cs" type="Script" id=1]
-
-[sub_resource type="RayShape2D" id=3]
 
 [sub_resource type="QuadMesh" id=1]
 size = Vector2( 50, 50 )
@@ -12,9 +10,13 @@ radius = 25.0
 
 [node name="Player" type="KinematicBody2D"]
 script = ExtResource( 1 )
-floorRayCast = SubResource( 3 )
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+mesh = SubResource( 1 )
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="."]
+position = Vector2( 0, 40 )
+scale = Vector2( 0.279999, 1 )
 mesh = SubResource( 1 )
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
